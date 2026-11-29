@@ -13,12 +13,12 @@ cover_image: /../assets/formula.png
 
 # 先看题目
 
-**题目：**下列矩阵中，与$A=\begin{pmatrix}1&1&0\\0&1&1\\0&0&1\end{pmatrix}$相似的是：
+**题目：**下列矩阵中，与$A=\begin{pmatrix}1&1&0\cr0&1&1\cr0&0&1\end{pmatrix}$相似的是：
 
-- **$A$、** $\begin{pmatrix}1&1&-1\\0&1&1\\0&0&1\end{pmatrix}$
-- **$B$、** $\begin{pmatrix}1&0&-1\\0&1&1\\0&0&1\end{pmatrix}$
-- **$C$、** $\begin{pmatrix}1&1&-1\\0&1&0\\0&0&1\end{pmatrix}$
-- **$D$、** $\begin{pmatrix}1&0&-1\\0&1&0\\0&0&1\end{pmatrix}$
+- **$A$、** $\begin{pmatrix}1&1&-1\cr0&1&1\cr0&0&1\end{pmatrix}$
+- **$B$、** $\begin{pmatrix}1&0&-1\cr0&1&1\cr0&0&1\end{pmatrix}$
+- **$C$、** $\begin{pmatrix}1&1&-1\cr0&1&0\cr0&0&1\end{pmatrix}$
+- **$D$、** $\begin{pmatrix}1&0&-1\cr0&1&0\cr0&0&1\end{pmatrix}$
 
 ---
 
