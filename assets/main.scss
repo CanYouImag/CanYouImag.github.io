@@ -575,6 +575,11 @@ body {
   min-width: 100%;
 }
 
+// Keep short row headers (e.g. 章名、项目名) on one line so they don't split mid-word
+.post-content table.rowhead-nowrap th[scope="row"] {
+  white-space: nowrap;
+}
+
 .table-wrapper table.table-wide {
   width: max-content;
   min-width: 100%;
