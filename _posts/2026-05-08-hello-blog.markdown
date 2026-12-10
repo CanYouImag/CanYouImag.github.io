@@ -99,7 +99,7 @@ cover_image: /../assets/wangye.png
    jekyll new myblog
    ```
 
-   这条命令会在你的工作目录下创建一个名为"$\mathrm{myblog}$"的文件夹，不喜欢这个名字可以修改上面的命令中“$\mathrm{myblog}$”那部分。
+   这条命令会在你的工作目录下创建一个名为“$\mathrm{myblog}$”的文件夹，不喜欢这个名字可以修改上面的命令中“$\mathrm{myblog}$”那部分。
 
    然后终端进入到新建的“$\mathrm{myblog}$”文件夹（请道友实地操作的时候进入你自己创建的文件夹），运行如下命令：
 
@@ -110,7 +110,7 @@ cover_image: /../assets/wangye.png
    等待命令执行成功后，进入终端给出的网址（可以按住$\mathrm{ctrl}$，然后鼠标左键网址，就能进入这个本地网站了）
 
 3. **布置阵法**
-   首先，你得在$\mathrm{github}$上创建一个仓库，命名为“***你的用户名.$\text{github.io}$***”格式，如你的账号用户名是@$\mathrm{zhangsan}$，那么仓库就命名为"$\text{zhangsan.github.io}$"。
+   首先，你得在$\mathrm{github}$上创建一个仓库，命名为“***你的用户名.$\text{github.io}$***”格式，如你的账号用户名是@$\mathrm{zhangsan}$，那么仓库就命名为“$\text{zhangsan.github.io}$”。
 
    在博客根目录下运行：
 
